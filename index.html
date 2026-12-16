@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>企业数据资产目录与质量巡检助手｜202364123 张智祚</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="loginView" class="login-shell">
+    <div class="login-card">
+      <div class="login-brand">DQ</div>
+      <h1>企业数据资产目录与质量巡检助手</h1>
+      <p class="login-sub">云栖生活用品有限公司 · 离线演示环境 · 题目 A</p>
+      <form id="loginForm">
+        <label for="user">学号 / 账号</label>
+        <input id="user" name="user" autocomplete="username" value="202364123" required />
+        <label for="pass">访问口令</label>
+        <input id="pass" name="pass" type="password" autocomplete="current-password" value="Zzz@20261015" required />
+        <div id="loginError" class="login-error" role="alert"></div>
+        <button type="submit">登录巡检台</button>
+      </form>
+      <div class="login-hint">
+        <strong>演示账号</strong>：202364123&nbsp;&nbsp;/&nbsp;&nbsp;Zzz@20261015<br />
+        本页面为课程脱敏数据的本地演示，不做真实身份认证。
+      </div>
+      <div class="login-meta">张智祚 · 2023级大数据管理与应用3班 · 基准日 2026-12-01</div>
+    </div>
+  </div>
+
+  <div id="appView" class="app-shell hidden">
+    <aside class="sidebar">
+      <div class="side-title"><span class="logo">DQ</span><span>质量巡检台</span></div>
+      <nav id="nav">
+        <button data-tab="overview" class="active">总览</button>
+        <button data-tab="catalog">资产目录</button>
+        <button data-tab="rules">质量规则</button>
+        <button data-tab="ledger">人工台账</button>
+        <button data-tab="scores">对账与评分</button>
+        <button data-tab="changes">变更与留痕</button>
+        <button data-tab="lineage">血缘关系</button>
+      </nav>
+      <div class="side-foot">
+        <div>202364123</div>
+        <div>张智祚</div>
+        <button id="logoutBtn" class="ghost">退出登录</button>
+      </div>
+    </aside>
+    <main class="main">
+      <header class="topbar">
+        <div>
+          <h1 id="pageTitle">总览</h1>
+          <p id="pageDesc">四张表 · 29 条规则 · 40 行人工基准</p>
+        </div>
+        <div class="top-actions">
+          <span class="badge">v2 已发布</span>
+          <button id="exportBtn" class="ghost">导出当前视图 CSV</button>
+        </div>
+      </header>
+      <section id="content" class="content"></section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
