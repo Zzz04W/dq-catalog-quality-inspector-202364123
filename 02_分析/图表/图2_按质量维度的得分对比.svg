@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="40" y="58" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="30" font-weight="700" fill="#162a47">图2 按质量维度的得分对比</text>
+<text x="40" y="92" font-family="PingFang SC, Microsoft YaHei, sans-serif" font-size="16" fill="#64748b">统计口径：四表各维度得分的算术平均；基准日 2026-12-01</text>
+<line x1="140" y1="720.0" x2="1260" y2="720.0" stroke="#dbe4ef"/>
+<text x="128" y="725.0" text-anchor="end" font-size="14" fill="#64748b">0</text>
+<line x1="140" y1="660.0" x2="1260" y2="660.0" stroke="#dbe4ef"/>
+<text x="128" y="665.0" text-anchor="end" font-size="14" fill="#64748b">10</text>
+<line x1="140" y1="600.0" x2="1260" y2="600.0" stroke="#dbe4ef"/>
+<text x="128" y="605.0" text-anchor="end" font-size="14" fill="#64748b">20</text>
+<line x1="140" y1="540.0" x2="1260" y2="540.0" stroke="#dbe4ef"/>
+<text x="128" y="545.0" text-anchor="end" font-size="14" fill="#64748b">30</text>
+<line x1="140" y1="480.0" x2="1260" y2="480.0" stroke="#dbe4ef"/>
+<text x="128" y="485.0" text-anchor="end" font-size="14" fill="#64748b">40</text>
+<line x1="140" y1="420.0" x2="1260" y2="420.0" stroke="#dbe4ef"/>
+<text x="128" y="425.0" text-anchor="end" font-size="14" fill="#64748b">50</text>
+<line x1="140" y1="360.0" x2="1260" y2="360.0" stroke="#dbe4ef"/>
+<text x="128" y="365.0" text-anchor="end" font-size="14" fill="#64748b">60</text>
+<line x1="140" y1="300.0" x2="1260" y2="300.0" stroke="#dbe4ef"/>
+<text x="128" y="305.0" text-anchor="end" font-size="14" fill="#64748b">70</text>
+<line x1="140" y1="240.0" x2="1260" y2="240.0" stroke="#dbe4ef"/>
+<text x="128" y="245.0" text-anchor="end" font-size="14" fill="#64748b">80</text>
+<line x1="140" y1="180.0" x2="1260" y2="180.0" stroke="#dbe4ef"/>
+<text x="128" y="185.0" text-anchor="end" font-size="14" fill="#64748b">90</text>
+<line x1="140" y1="120.0" x2="1260" y2="120.0" stroke="#dbe4ef"/>
+<text x="128" y="125.0" text-anchor="end" font-size="14" fill="#64748b">100</text>
+<rect x="187.3" y="278.4" width="92" height="441.6" rx="4" fill="#f0a43a"/>
+<text x="233.3" y="268.4" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">73.60</text>
+<text x="233.3" y="752" text-anchor="middle" font-size="17" fill="#1c2733">完整性</text>
+<rect x="374.0" y="124.4" width="92" height="595.6" rx="4" fill="#4472c4"/>
+<text x="420.0" y="114.4" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">99.27</text>
+<text x="420.0" y="752" text-anchor="middle" font-size="17" fill="#1c2733">唯一性</text>
+<rect x="560.7" y="223.4" width="92" height="496.6" rx="4" fill="#f0a43a"/>
+<text x="606.7" y="213.4" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">82.77</text>
+<text x="606.7" y="752" text-anchor="middle" font-size="17" fill="#1c2733">规范性</text>
+<rect x="747.3" y="135.8" width="92" height="584.2" rx="4" fill="#4472c4"/>
+<text x="793.3" y="125.8" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">97.37</text>
+<text x="793.3" y="752" text-anchor="middle" font-size="17" fill="#1c2733">有效性</text>
+<rect x="934.0" y="152.2" width="92" height="567.8" rx="4" fill="#4472c4"/>
+<text x="980.0" y="142.2" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">94.64</text>
+<text x="980.0" y="752" text-anchor="middle" font-size="17" fill="#1c2733">准确性</text>
+<rect x="1120.7" y="123.8" width="92" height="596.2" rx="4" fill="#4472c4"/>
+<text x="1166.7" y="113.8" text-anchor="middle" font-size="17" font-weight="700" fill="#1c2733">99.36</text>
+<text x="1166.7" y="752" text-anchor="middle" font-size="17" fill="#1c2733">时效性</text>
+<line x1="140" y1="720" x2="1260" y2="720" stroke="#94a3b8"/>
+<text x="130" y="775" font-size="16" fill="#64748b">图注：规范性平均得分最低，主要受客户日期多格式、渠道别名与品类写法影响；时效性得分最高，但仍存在 282 行订单时间倒挂。</text>
+<text x="130" y="810" font-size="14" fill="#94a3b8">数据点来自“质量分”工作表四表得分的算术平均；本图用矢量格式输出，分辨率不受缩放影响。</text>
+</svg>
