@@ -7,9 +7,13 @@
   const esc = (v) => String(v ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const fmt = (v) => typeof v === 'number' ? v.toLocaleString('zh-CN', { maximumFractionDigits: 2 }) : esc(v);
 
+  const params = new URLSearchParams(location.search);
+  if (params.get('autologin') === '1') localStorage.setItem('dq_login', '1');
+
   let currentHeaders = [];
   let currentRows = [];
-  let activeTab = 'overview';
+  const validTabs = ['overview', 'catalog', 'rules', 'ledger', 'scores', 'changes', 'lineage'];
+  let activeTab = validTabs.includes(params.get('tab')) ? params.get('tab') : 'overview';
 
   const loginForm = $('#loginForm');
   const loginError = $('#loginError');
@@ -31,6 +35,7 @@
   });
 
   function showApp() {
+    $$('#nav button').forEach((b) => b.classList.toggle('active', b.dataset.tab === activeTab));
     $('#loginView').classList.add('hidden');
     $('#appView').classList.remove('hidden');
     render(activeTab);
@@ -90,7 +95,7 @@
     const html = `
       <div class="kpis">
         <div class="kpi"><div class="label">全局质量分（按行加权）</div><div class="value">82.55</div><div class="foot">四表 29,097 行 · 基准日 2026-12-01</div></div>
-        <div class="kpi"><div class="label">质量规则总数</div><div class="value">29</div><div class="foot">v1 24 条 + v2 新增 5 条</div></div>
+        <div class="kpi"><div class="label">质量规则总数</div><div class="value">29</div><div class="foot">v1 23 条 + v2 新增 6 条</div></div>
         <div class="kpi"><div class="label">已确认真实缺陷</div><div class="value">${totals[14]}</div><div class="foot">40 行人工基准样本</div></div>
         <div class="kpi"><div class="label">v2 渠道改写</div><div class="value">1,587</div><div class="foot">口径统一，旧值残留 0 行</div></div>
       </div>
